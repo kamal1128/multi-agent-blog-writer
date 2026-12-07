@@ -1,0 +1,24 @@
+
+# LangGraph
+langgraph
+
+# LangChain
+langchain-core
+langchain-community
+langchain-groq
+
+# Data validation
+pydantic
+
+# Web research
+tavily-python
+
+# Frontend
+streamlit
+pandas
+
+# Environment variables
+python-dotenv
+
+# Image handling
+Pillow
